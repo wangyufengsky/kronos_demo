@@ -1,0 +1,14 @@
+{
+  "symbol": "002049",
+  "prediction_time": "20251021_085852",
+  "prediction_horizon": "3小时",
+  "prediction_periods": 36,
+  "config": {
+    "temperature": 0.5,
+    "top_p": 0.8,
+    "num_samples": 30,
+    "forecast_horizon": 36
+  },
+  "statistics": {
+    "close_mean": {
+      

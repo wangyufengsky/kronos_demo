@@ -1,0 +1,14 @@
+{
+  "symbol": "002049",
+  "timestamp": "20251009_064748",
+  "shape": {
+    "periods": 48,
+    "samples": 30
+  },
+  "config": {
+    "temperature": 0.5,
+    "top_p": 0.8,
+    "num_samples": 30,
+    "forecast_horizon": 48
+  }
+}

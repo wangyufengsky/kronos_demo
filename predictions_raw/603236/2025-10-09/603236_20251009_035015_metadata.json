@@ -1,0 +1,14 @@
+{
+  "symbol": "603236",
+  "timestamp": "20251009_035015",
+  "shape": {
+    "periods": 48,
+    "samples": 30
+  },
+  "config": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "num_samples": 30,
+    "forecast_horizon": 48
+  }
+}

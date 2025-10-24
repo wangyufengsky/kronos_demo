@@ -1,0 +1,37 @@
+{
+  "num_comparisons": 48,
+  "mean_absolute_error": 12.845005702972413,
+  "mean_absolute_percentage_error": 13.753350739715112,
+  "within_1std_rate": 0.0,
+  "within_2std_rate": 0.0,
+  "accuracy_rate": 0.0,
+  "best_prediction": {
+    "timestamp": "2025-09-10 11:25:00",
+    "actual_close": 95.63,
+    "pred_mean": 102.43379211425781,
+    "pred_median": 102.49443054199219,
+    "pred_std": 1.3908917903900146,
+    "error": 6.803792114257817,
+    "error_percent": 7.114704710088693,
+    "within_1std": false,
+    "within_2std": false,
+    "is_historical_simulation": true
+  },
+  "worst_prediction": {
+    "timestamp": "2025-09-09 13:25:00",
+    "actual_close": 92.32,
+    "pred_mean": 109.32418823242188,
+    "pred_median": 109.30833435058594,
+    "pred_std": 0.7543908953666687,
+    "error": 17.004188232421882,
+    "error_percent": 18.41874808537899,
+    "within_1std": false,
+    "within_2std": false,
+    "is_historical_simulation": true
+  },
+  "is_historical_simulation": true,
+  "historical_segment_range": {
+    "start": "2025-09-09 13:05:00",
+    "end": "2025-09-10 11:30:00"
+  }
+}

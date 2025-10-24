@@ -1,0 +1,30 @@
+{
+  "num_comparisons": 19,
+  "mean_absolute_error": 3.3387847900390626,
+  "mean_absolute_percentage_error": 3.559666857604598,
+  "within_1std_rate": 0.0,
+  "within_2std_rate": 0.0,
+  "accuracy_rate": 1.0,
+  "best_prediction": {
+    "timestamp": "2025-10-09 10:00:00",
+    "actual_close": 91.51,
+    "pred_mean": 90.59552764892578,
+    "pred_median": 90.57763671875,
+    "pred_std": 0.18979549407958984,
+    "error": -0.9144723510742239,
+    "error_percent": -0.9993141198494414,
+    "within_1std": false,
+    "within_2std": false
+  },
+  "worst_prediction": {
+    "timestamp": "2025-10-09 10:25:00",
+    "actual_close": 94.54,
+    "pred_mean": 90.47501373291016,
+    "pred_median": 90.4268798828125,
+    "pred_std": 0.24157869815826416,
+    "error": -4.06498626708985,
+    "error_percent": -4.299752768235508,
+    "within_1std": false,
+    "within_2std": false
+  }
+}
